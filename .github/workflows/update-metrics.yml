@@ -2,25 +2,27 @@ name: Update LMCache metrics
 
 on:
   schedule:
-    - cron: "17 18 * * *"
+    # UTC: four opportunities per day, including the original nightly refresh.
+    - cron: "17 0,6,12,18 * * *"
   workflow_dispatch:
 
 permissions:
-  contents: write
-  pages: write
-  id-token: write
+  contents: read
 
 concurrency:
   group: pages
   cancel-in-progress: false
 
 jobs:
-  build-and-deploy:
+  build:
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-
+    timeout-minutes: 20
+    permissions:
+      contents: write
+      pages: read
+    outputs:
+      artifact_name: ${{ steps.artifact.outputs.name }}
+      generated_at: ${{ steps.snapshot.outputs.generated_at }}
     steps:
       - name: Checkout
         uses: actions/checkout@v5
@@ -28,8 +30,13 @@ jobs:
       - name: Set up Pages
         uses: actions/configure-pages@v5
 
-      - name: Test metrics collector
-        run: python3 -m unittest discover -s tests -v
+      - name: Test metrics collector and frontend
+        run: |
+          python3 -m unittest discover -s tests -v
+          node --check site/assets/app.js
+          node --check site/assets/day-window.js
+          node tests/test_day_window.js
+          node tests/test_app.js
 
       - name: Fetch LMCache metrics
         env:
@@ -39,6 +46,11 @@ jobs:
           FULL_HISTORY: "false"
           OUTPUT_PATH: site/data/lmcache-metrics.json
         run: python3 scripts/fetch_lmcache_metrics.py
+
+      - name: Record snapshot and artifact identity
+        id: snapshot
+        run: |
+          python3 -c 'import json, os; data=json.load(open("site/data/lmcache-metrics.json")); print("generated_at=" + data["generated_at"], file=open(os.environ["GITHUB_OUTPUT"], "a"))'
 
       - name: Commit updated data
         run: |
@@ -52,11 +64,82 @@ jobs:
           git commit -m "Update LMCache metrics data"
           git push
 
+      - name: Name Pages artifact for this attempt
+        id: artifact
+        run: echo "name=github-pages-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}" >> "$GITHUB_OUTPUT"
+
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v4
         with:
+          name: ${{ steps.artifact.outputs.name }}
           path: site
+          retention-days: 3
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      actions: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Wait for Pages artifact visibility
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ARTIFACT_NAME: ${{ needs.build.outputs.artifact_name }}
+        run: |
+          for attempt in {1..30}; do
+            if count=$(gh api --paginate --slurp "repos/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}/artifacts" \
+              | jq --arg name "$ARTIFACT_NAME" '[.[].artifacts[] | select(.name == $name and (.expired | not))] | length') && [ "$count" = "1" ]; then
+              echo "Pages artifact is visible."
+              exit 0
+            fi
+            echo "Artifact not yet visible (attempt ${attempt}/30)."
+            sleep 5
+          done
+          echo "::error::Pages artifact did not become visible within 150 seconds."
+          exit 1
 
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
+        with:
+          artifact_name: ${{ needs.build.outputs.artifact_name }}
+
+      - name: Verify published snapshot
+        env:
+          PAGE_URL: ${{ steps.deployment.outputs.page_url }}
+          EXPECTED_GENERATED_AT: ${{ needs.build.outputs.generated_at }}
+        run: |
+          python3 - <<'PY'
+          import json
+          import os
+          import time
+          import urllib.error
+          import urllib.request
+
+          expected = os.environ["EXPECTED_GENERATED_AT"]
+          url = os.environ["PAGE_URL"].rstrip("/") + "/data/lmcache-metrics.json"
+          for attempt in range(30):
+              try:
+                  request = urllib.request.Request(
+                      url + "?verify=" + str(time.time_ns()),
+                      headers={"Cache-Control": "no-cache"},
+                  )
+                  with urllib.request.urlopen(request, timeout=15) as response:
+                      data = json.load(response)
+                  if data.get("generated_at") == expected:
+                      print("Published snapshot verified:", expected)
+                      print("Contributors:", data["summary"]["current_contributors"])
+                      break
+                  print("Waiting for the published snapshot; got", data.get("generated_at"))
+              except (urllib.error.URLError, TimeoutError, ValueError) as error:
+                  print("Waiting for Pages:", error)
+              time.sleep(5)
+          else:
+              raise SystemExit("Published snapshot did not match this run after 30 checks")
+          PY

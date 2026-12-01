@@ -118,6 +118,24 @@ homepage contributor count and keep the previously observed contributor snapshot
 
 ## Deployment
 
-The `Update LMCache metrics` workflow runs nightly and can also be triggered
-manually. It updates `site/data/lmcache-metrics.json`, commits the refreshed
-snapshot, and publishes the static site through GitHub Pages.
+The `Update LMCache metrics` workflow attempts a refresh every six hours
+(02:17, 08:17, 14:17, and 20:17 Asia/Shanghai) and supports manual dispatch.
+GitHub's scheduled triggers can be delayed or dropped, so the additional runs
+provide further opportunities to recover from a missed trigger; they do not
+guarantee an exact update time.
+
+The build job tests the collector and frontend, refreshes and commits the data,
+and uploads a Pages artifact. A separate deployment job waits up to 150 seconds
+for that artifact to appear in the Actions API before deploying. Artifact names
+include the run and attempt IDs so reruns cannot collide with earlier uploads.
+After deployment, the workflow checks that the public JSON's `generated_at`
+matches this run, retrying while the CDN catches up. A mismatch fails the run.
+To recover, dispatch a new run, or rerun only the failed deployment job while
+its artifact is retained (three days).
+
+This avoids the upload/discovery race reported in
+[actions/deploy-pages#451](https://github.com/actions/deploy-pages/issues/451).
+PR rows stop at collection time, rather than extending old events to today
+with zero activity. The page shows the snapshot's time, labels PR counts with
+their actual day, and warns when data is more than 24 hours old. Missed
+contributor snapshots remain gaps; they are never fabricated.

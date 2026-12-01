@@ -5,11 +5,6 @@ const WINDOW_KEY = "lmcacheInsightsWindow";
 const DAY_CONFIG_KEY = "lmcacheInsightsDayConfig";
 
 const numberFormatter = new Intl.NumberFormat("en-US");
-const dateFormatter = new Intl.DateTimeFormat("en-US", {
-  month: "short",
-  day: "numeric",
-  year: "numeric",
-});
 
 let metrics = null;
 let charts = [];
@@ -109,7 +104,11 @@ function refreshRows() {
   const hasEvents =
     metrics.events && Array.isArray(metrics.events.prs) && metrics.events.prs.length > 0;
   if (hasEvents) {
-    rows = DayWindow.buildDailyRows(metrics.events, dayConfig, Date.now());
+    // Do not invent zero-activity days after the last successful collection.
+    const collectedAt = Date.parse(metrics.generated_at);
+    rows = DayWindow.buildDailyRows(
+      metrics.events, dayConfig, Number.isFinite(collectedAt) ? collectedAt : Date.now(),
+    );
     usingClientWindow = true;
   } else {
     rows = Array.isArray(metrics.daily) ? metrics.daily : [];
@@ -421,9 +420,12 @@ function renderSummary() {
   setKpiLinks(today);
 
   const generated = metrics.generated_at
-    ? dateFormatter.format(new Date(metrics.generated_at))
+    ? new Date(metrics.generated_at).toLocaleString("en-US", { timeZone: metrics.timezone })
     : "No generated timestamp";
-  setText("updatedAt", `Updated ${generated} (${metrics.timezone})`);
+  const stale = Date.now() - Date.parse(metrics.generated_at) > 24 * 60 * 60 * 1000;
+  setText("updatedAt", `${stale ? "Data is stale · " : ""}Updated ${generated} (${metrics.timezone})`);
+  setText("mergedPrLabel", `Merged (${today.date})`);
+  setText("closedPrLabel", `Closed (${today.date})`);
 }
 
 function renderDayWindowNote() {
@@ -437,7 +439,7 @@ function renderDayWindowNote() {
   }
   const hour = pad2(dayConfig.dayStartHour);
   note.textContent =
-    `Day window: ${hour}:00 → next day ${hour}:00 (${tzLabel(dayConfig.tz)}) · Draft PRs excluded`;
+    `Day window: ${hour}:00 → next day ${hour}:00 (${tzLabel(dayConfig.tz)}) · Draft PRs excluded · Latest day: ${rows.at(-1)?.date ?? "unavailable"} (through collection time)`;
   note.className = "day-note";
 }
 
