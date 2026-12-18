@@ -10176,11 +10176,11 @@
       "date": "2026-12-04",
       "forks_total": 2232,
       "github_contributors_total": 473,
-      "pr_net": -1,
+      "pr_net": -2,
       "prs_closed": 21,
       "prs_merged": 15,
-      "prs_open_eod": 498,
-      "prs_opened": 20,
+      "prs_open_eod": 497,
+      "prs_opened": 19,
       "stars_total": 12568
     },
     {
@@ -10191,7 +10191,7 @@
       "pr_net": -1,
       "prs_closed": 14,
       "prs_merged": 11,
-      "prs_open_eod": 497,
+      "prs_open_eod": 496,
       "prs_opened": 13,
       "stars_total": 12573
     },
@@ -10203,7 +10203,7 @@
       "pr_net": 2,
       "prs_closed": 6,
       "prs_merged": 2,
-      "prs_open_eod": 499,
+      "prs_open_eod": 498,
       "prs_opened": 8,
       "stars_total": 12578
     },
@@ -10215,7 +10215,7 @@
       "pr_net": 2,
       "prs_closed": 26,
       "prs_merged": 21,
-      "prs_open_eod": 501,
+      "prs_open_eod": 500,
       "prs_opened": 28,
       "stars_total": 12583
     },
@@ -10227,7 +10227,7 @@
       "pr_net": -9,
       "prs_closed": 32,
       "prs_merged": 25,
-      "prs_open_eod": 492,
+      "prs_open_eod": 491,
       "prs_opened": 23,
       "stars_total": 12590
     },
@@ -10239,7 +10239,7 @@
       "pr_net": 0,
       "prs_closed": 21,
       "prs_merged": 10,
-      "prs_open_eod": 492,
+      "prs_open_eod": 491,
       "prs_opened": 21,
       "stars_total": 12603
     },
@@ -10248,11 +10248,11 @@
       "date": "2026-12-10",
       "forks_total": 2272,
       "github_contributors_total": 479,
-      "pr_net": 10,
+      "pr_net": 11,
       "prs_closed": 16,
       "prs_merged": 12,
       "prs_open_eod": 502,
-      "prs_opened": 26,
+      "prs_opened": 27,
       "stars_total": 12607
     },
     {
@@ -10272,11 +10272,11 @@
       "date": "2026-12-12",
       "forks_total": 2280,
       "github_contributors_total": 482,
-      "pr_net": 8,
+      "pr_net": 7,
       "prs_closed": 13,
       "prs_merged": 7,
-      "prs_open_eod": 511,
-      "prs_opened": 21,
+      "prs_open_eod": 510,
+      "prs_opened": 20,
       "stars_total": 12626
     },
     {
@@ -10287,7 +10287,7 @@
       "pr_net": 1,
       "prs_closed": 7,
       "prs_merged": 5,
-      "prs_open_eod": 512,
+      "prs_open_eod": 511,
       "prs_opened": 8,
       "stars_total": 12624
     },
@@ -10299,7 +10299,7 @@
       "pr_net": 14,
       "prs_closed": 7,
       "prs_merged": 3,
-      "prs_open_eod": 526,
+      "prs_open_eod": 525,
       "prs_opened": 21,
       "stars_total": 12635
     },
@@ -10311,7 +10311,7 @@
       "pr_net": -14,
       "prs_closed": 23,
       "prs_merged": 19,
-      "prs_open_eod": 512,
+      "prs_open_eod": 511,
       "prs_opened": 9,
       "stars_total": 12642
     },
@@ -10323,7 +10323,7 @@
       "pr_net": 11,
       "prs_closed": 9,
       "prs_merged": 6,
-      "prs_open_eod": 523,
+      "prs_open_eod": 522,
       "prs_opened": 20,
       "stars_total": 12643
     },
@@ -10335,20 +10335,20 @@
       "pr_net": -1,
       "prs_closed": 27,
       "prs_merged": 21,
-      "prs_open_eod": 522,
+      "prs_open_eod": 521,
       "prs_opened": 26,
       "stars_total": 12649
     },
     {
       "contributors_total": 461,
       "date": "2026-12-18",
-      "forks_total": 2310,
+      "forks_total": 2311,
       "github_contributors_total": 492,
-      "pr_net": 6,
-      "prs_closed": 6,
-      "prs_merged": 6,
+      "pr_net": 7,
+      "prs_closed": 15,
+      "prs_merged": 14,
       "prs_open_eod": 528,
-      "prs_opened": 12,
+      "prs_opened": 22,
       "stars_total": 12656
     }
   ],
@@ -27925,7 +27925,7 @@
         "merged_at": "2026-09-22T05:20:18Z"
       },
       {
-        "closed_at": null,
+        "closed_at": "2026-12-18T02:14:23Z",
         "created_at": "2026-09-18T23:36:37Z",
         "merged_at": null
       },
@@ -34095,9 +34095,9 @@
         "merged_at": "2026-12-05T03:11:47Z"
       },
       {
-        "closed_at": null,
+        "closed_at": "2026-12-18T02:11:40Z",
         "created_at": "2026-12-03T23:00:18Z",
-        "merged_at": null
+        "merged_at": "2026-12-18T02:11:40Z"
       },
       {
         "closed_at": "2026-12-15T16:13:51Z",
@@ -34128,11 +34128,6 @@
         "closed_at": "2026-12-07T20:40:03Z",
         "created_at": "2026-12-04T02:03:18Z",
         "merged_at": "2026-12-07T20:40:03Z"
-      },
-      {
-        "closed_at": null,
-        "created_at": "2026-12-04T02:07:35Z",
-        "merged_at": null
       },
       {
         "closed_at": "2026-12-04T12:10:20Z",
@@ -34676,6 +34671,11 @@
       },
       {
         "closed_at": null,
+        "created_at": "2026-12-10T02:46:14Z",
+        "merged_at": null
+      },
+      {
+        "closed_at": null,
         "created_at": "2026-12-10T04:00:45Z",
         "merged_at": null
       },
@@ -34842,11 +34842,6 @@
       {
         "closed_at": null,
         "created_at": "2026-12-11T15:49:25Z",
-        "merged_at": null
-      },
-      {
-        "closed_at": null,
-        "created_at": "2026-12-11T16:02:56Z",
         "merged_at": null
       },
       {
@@ -35210,9 +35205,9 @@
         "merged_at": null
       },
       {
-        "closed_at": null,
+        "closed_at": "2026-12-18T04:19:55Z",
         "created_at": "2026-12-16T10:02:50Z",
-        "merged_at": null
+        "merged_at": "2026-12-18T04:19:55Z"
       },
       {
         "closed_at": null,
@@ -35295,14 +35290,14 @@
         "merged_at": "2026-12-17T21:36:25Z"
       },
       {
-        "closed_at": null,
+        "closed_at": "2026-12-17T22:46:49Z",
         "created_at": "2026-12-17T03:18:53Z",
-        "merged_at": null
+        "merged_at": "2026-12-17T22:46:49Z"
       },
       {
-        "closed_at": null,
+        "closed_at": "2026-12-18T00:24:56Z",
         "created_at": "2026-12-17T03:20:05Z",
-        "merged_at": null
+        "merged_at": "2026-12-18T00:24:56Z"
       },
       {
         "closed_at": "2026-12-17T13:00:36Z",
@@ -35310,9 +35305,9 @@
         "merged_at": "2026-12-17T13:00:36Z"
       },
       {
-        "closed_at": null,
+        "closed_at": "2026-12-17T23:30:00Z",
         "created_at": "2026-12-17T04:06:25Z",
-        "merged_at": null
+        "merged_at": "2026-12-17T23:29:59Z"
       },
       {
         "closed_at": "2026-12-17T21:58:30Z",
@@ -35320,14 +35315,14 @@
         "merged_at": "2026-12-17T21:58:30Z"
       },
       {
-        "closed_at": null,
+        "closed_at": "2026-12-17T23:00:16Z",
         "created_at": "2026-12-17T04:09:16Z",
-        "merged_at": null
+        "merged_at": "2026-12-17T23:00:16Z"
       },
       {
-        "closed_at": null,
+        "closed_at": "2026-12-18T00:47:55Z",
         "created_at": "2026-12-17T04:13:29Z",
-        "merged_at": null
+        "merged_at": "2026-12-18T00:47:55Z"
       },
       {
         "closed_at": null,
@@ -35340,9 +35335,9 @@
         "merged_at": null
       },
       {
-        "closed_at": null,
+        "closed_at": "2026-12-17T23:09:14Z",
         "created_at": "2026-12-17T04:57:13Z",
-        "merged_at": null
+        "merged_at": "2026-12-17T23:09:14Z"
       },
       {
         "closed_at": null,
@@ -35428,19 +35423,69 @@
         "closed_at": null,
         "created_at": "2026-12-17T20:47:28Z",
         "merged_at": null
+      },
+      {
+        "closed_at": null,
+        "created_at": "2026-12-17T21:28:29Z",
+        "merged_at": null
+      },
+      {
+        "closed_at": null,
+        "created_at": "2026-12-17T22:39:06Z",
+        "merged_at": null
+      },
+      {
+        "closed_at": null,
+        "created_at": "2026-12-18T01:19:34Z",
+        "merged_at": null
+      },
+      {
+        "closed_at": null,
+        "created_at": "2026-12-18T01:20:08Z",
+        "merged_at": null
+      },
+      {
+        "closed_at": null,
+        "created_at": "2026-12-18T01:29:04Z",
+        "merged_at": null
+      },
+      {
+        "closed_at": null,
+        "created_at": "2026-12-18T01:31:45Z",
+        "merged_at": null
+      },
+      {
+        "closed_at": null,
+        "created_at": "2026-12-18T01:43:52Z",
+        "merged_at": null
+      },
+      {
+        "closed_at": null,
+        "created_at": "2026-12-18T02:02:04Z",
+        "merged_at": null
+      },
+      {
+        "closed_at": null,
+        "created_at": "2026-12-18T02:47:55Z",
+        "merged_at": null
+      },
+      {
+        "closed_at": null,
+        "created_at": "2026-12-18T03:23:20Z",
+        "merged_at": null
       }
     ]
   },
   "excludes_drafts": true,
-  "generated_at": "2026-12-17T22:03:04.802186Z",
+  "generated_at": "2026-12-18T05:19:14.807853Z",
   "repository": "LMCache/LMCache",
   "summary": {
     "current_contributors": 492,
-    "current_forks": 2310,
+    "current_forks": 2311,
     "current_open_prs": 528,
     "current_stars": 12656,
     "estimated_contributors": 461,
-    "untracked_forks": 438,
+    "untracked_forks": 439,
     "visible_forks_tracked": 1872
   },
   "timezone": "Asia/Shanghai"
