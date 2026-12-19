@@ -10357,11 +10357,23 @@
       "forks_total": 2315,
       "github_contributors_total": 492,
       "pr_net": -3,
-      "prs_closed": 11,
-      "prs_merged": 9,
+      "prs_closed": 13,
+      "prs_merged": 10,
       "prs_open_eod": 537,
-      "prs_opened": 8,
+      "prs_opened": 10,
       "stars_total": 12664
+    },
+    {
+      "contributors_total": 461,
+      "date": "2026-12-20",
+      "forks_total": 2316,
+      "github_contributors_total": 492,
+      "pr_net": 0,
+      "prs_closed": 0,
+      "prs_merged": 0,
+      "prs_open_eod": 537,
+      "prs_opened": 0,
+      "stars_total": 12665
     }
   ],
   "events": {
@@ -32992,7 +33004,7 @@
         "merged_at": "2026-11-22T03:46:47Z"
       },
       {
-        "closed_at": null,
+        "closed_at": "2026-12-19T15:13:48Z",
         "created_at": "2026-11-19T14:20:46Z",
         "merged_at": null
       },
@@ -35297,9 +35309,9 @@
         "merged_at": null
       },
       {
-        "closed_at": null,
+        "closed_at": "2026-12-19T14:46:32Z",
         "created_at": "2026-12-17T00:14:02Z",
-        "merged_at": null
+        "merged_at": "2026-12-19T14:46:32Z"
       },
       {
         "closed_at": null,
@@ -35592,6 +35604,11 @@
         "merged_at": null
       },
       {
+        "closed_at": null,
+        "created_at": "2026-12-19T01:31:06Z",
+        "merged_at": null
+      },
+      {
         "closed_at": "2026-12-19T07:04:15Z",
         "created_at": "2026-12-19T07:03:09Z",
         "merged_at": null
@@ -35610,19 +35627,24 @@
         "closed_at": null,
         "created_at": "2026-12-19T11:09:59Z",
         "merged_at": null
+      },
+      {
+        "closed_at": null,
+        "created_at": "2026-12-19T14:48:21Z",
+        "merged_at": null
       }
     ]
   },
   "excludes_drafts": true,
-  "generated_at": "2026-12-19T12:01:09.958671Z",
+  "generated_at": "2026-12-19T17:01:45.595364Z",
   "repository": "LMCache/LMCache",
   "summary": {
     "current_contributors": 492,
-    "current_forks": 2315,
+    "current_forks": 2316,
     "current_open_prs": 537,
-    "current_stars": 12664,
+    "current_stars": 12665,
     "estimated_contributors": 461,
-    "untracked_forks": 443,
+    "untracked_forks": 444,
     "visible_forks_tracked": 1872
   },
   "timezone": "Asia/Shanghai"
