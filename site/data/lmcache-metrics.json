@@ -10380,11 +10380,11 @@
       "date": "2026-12-21",
       "forks_total": 2321,
       "github_contributors_total": 492,
-      "pr_net": 0,
+      "pr_net": 2,
       "prs_closed": 0,
       "prs_merged": 0,
-      "prs_open_eod": 542,
-      "prs_opened": 0,
+      "prs_open_eod": 544,
+      "prs_opened": 2,
       "stars_total": 12669
     }
   ],
@@ -35679,16 +35679,26 @@
         "closed_at": null,
         "created_at": "2026-12-20T10:35:18Z",
         "merged_at": null
+      },
+      {
+        "closed_at": null,
+        "created_at": "2026-12-20T16:54:23Z",
+        "merged_at": null
+      },
+      {
+        "closed_at": null,
+        "created_at": "2026-12-20T19:01:48Z",
+        "merged_at": null
       }
     ]
   },
   "excludes_drafts": true,
-  "generated_at": "2026-12-20T17:20:14.850560Z",
+  "generated_at": "2026-12-20T21:35:16.354155Z",
   "repository": "LMCache/LMCache",
   "summary": {
     "current_contributors": 492,
     "current_forks": 2321,
-    "current_open_prs": 542,
+    "current_open_prs": 544,
     "current_stars": 12669,
     "estimated_contributors": 461,
     "untracked_forks": 449,
