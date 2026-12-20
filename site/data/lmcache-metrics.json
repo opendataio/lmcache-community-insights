@@ -10236,11 +10236,11 @@
       "date": "2026-12-09",
       "forks_total": 2264,
       "github_contributors_total": 478,
-      "pr_net": 0,
+      "pr_net": 1,
       "prs_closed": 21,
       "prs_merged": 10,
-      "prs_open_eod": 493,
-      "prs_opened": 21,
+      "prs_open_eod": 494,
+      "prs_opened": 22,
       "stars_total": 12603
     },
     {
@@ -10251,7 +10251,7 @@
       "pr_net": 11,
       "prs_closed": 16,
       "prs_merged": 12,
-      "prs_open_eod": 504,
+      "prs_open_eod": 505,
       "prs_opened": 27,
       "stars_total": 12607
     },
@@ -10263,7 +10263,7 @@
       "pr_net": 1,
       "prs_closed": 15,
       "prs_merged": 9,
-      "prs_open_eod": 505,
+      "prs_open_eod": 506,
       "prs_opened": 16,
       "stars_total": 12622
     },
@@ -10275,7 +10275,7 @@
       "pr_net": 8,
       "prs_closed": 13,
       "prs_merged": 7,
-      "prs_open_eod": 513,
+      "prs_open_eod": 514,
       "prs_opened": 21,
       "stars_total": 12626
     },
@@ -10287,7 +10287,7 @@
       "pr_net": 1,
       "prs_closed": 7,
       "prs_merged": 5,
-      "prs_open_eod": 514,
+      "prs_open_eod": 515,
       "prs_opened": 8,
       "stars_total": 12624
     },
@@ -10299,7 +10299,7 @@
       "pr_net": 14,
       "prs_closed": 7,
       "prs_merged": 3,
-      "prs_open_eod": 528,
+      "prs_open_eod": 529,
       "prs_opened": 21,
       "stars_total": 12635
     },
@@ -10311,7 +10311,7 @@
       "pr_net": -14,
       "prs_closed": 23,
       "prs_merged": 19,
-      "prs_open_eod": 514,
+      "prs_open_eod": 515,
       "prs_opened": 9,
       "stars_total": 12642
     },
@@ -10323,7 +10323,7 @@
       "pr_net": 11,
       "prs_closed": 9,
       "prs_merged": 6,
-      "prs_open_eod": 525,
+      "prs_open_eod": 526,
       "prs_opened": 20,
       "stars_total": 12643
     },
@@ -10335,7 +10335,7 @@
       "pr_net": 0,
       "prs_closed": 27,
       "prs_merged": 21,
-      "prs_open_eod": 525,
+      "prs_open_eod": 526,
       "prs_opened": 27,
       "stars_total": 12649
     },
@@ -10347,7 +10347,7 @@
       "pr_net": 15,
       "prs_closed": 20,
       "prs_merged": 17,
-      "prs_open_eod": 540,
+      "prs_open_eod": 541,
       "prs_opened": 35,
       "stars_total": 12658
     },
@@ -10359,20 +10359,20 @@
       "pr_net": -3,
       "prs_closed": 13,
       "prs_merged": 10,
-      "prs_open_eod": 537,
+      "prs_open_eod": 538,
       "prs_opened": 10,
       "stars_total": 12664
     },
     {
       "contributors_total": 461,
       "date": "2026-12-20",
-      "forks_total": 2316,
+      "forks_total": 2318,
       "github_contributors_total": 492,
       "pr_net": 1,
-      "prs_closed": 0,
-      "prs_merged": 0,
-      "prs_open_eod": 538,
-      "prs_opened": 1,
+      "prs_closed": 2,
+      "prs_merged": 1,
+      "prs_open_eod": 539,
+      "prs_opened": 3,
       "stars_total": 12666
     }
   ],
@@ -27994,7 +27994,7 @@
         "merged_at": "2026-09-28T17:38:08Z"
       },
       {
-        "closed_at": null,
+        "closed_at": "2026-12-20T01:36:57Z",
         "created_at": "2026-09-19T13:17:37Z",
         "merged_at": null
       },
@@ -34610,6 +34610,11 @@
       },
       {
         "closed_at": null,
+        "created_at": "2026-12-09T04:46:54Z",
+        "merged_at": null
+      },
+      {
+        "closed_at": null,
         "created_at": "2026-12-09T05:47:59Z",
         "merged_at": null
       },
@@ -35569,9 +35574,9 @@
         "merged_at": null
       },
       {
-        "closed_at": null,
+        "closed_at": "2026-12-20T03:31:54Z",
         "created_at": "2026-12-18T13:03:27Z",
-        "merged_at": null
+        "merged_at": "2026-12-20T03:31:54Z"
       },
       {
         "closed_at": null,
@@ -35637,19 +35642,29 @@
         "closed_at": null,
         "created_at": "2026-12-19T18:41:33Z",
         "merged_at": null
+      },
+      {
+        "closed_at": null,
+        "created_at": "2026-12-20T01:15:11Z",
+        "merged_at": null
+      },
+      {
+        "closed_at": null,
+        "created_at": "2026-12-20T01:18:57Z",
+        "merged_at": null
       }
     ]
   },
   "excludes_drafts": true,
-  "generated_at": "2026-12-19T21:16:12.668165Z",
+  "generated_at": "2026-12-20T04:57:12.224554Z",
   "repository": "LMCache/LMCache",
   "summary": {
     "current_contributors": 492,
-    "current_forks": 2316,
-    "current_open_prs": 538,
+    "current_forks": 2318,
+    "current_open_prs": 539,
     "current_stars": 12666,
     "estimated_contributors": 461,
-    "untracked_forks": 444,
+    "untracked_forks": 446,
     "visible_forks_tracked": 1872
   },
   "timezone": "Asia/Shanghai"
