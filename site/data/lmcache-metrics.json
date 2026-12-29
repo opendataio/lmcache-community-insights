@@ -9384,11 +9384,11 @@
       "date": "2026-09-29",
       "forks_total": 1964,
       "github_contributors_total": 365,
-      "pr_net": -13,
-      "prs_closed": 25,
+      "pr_net": -14,
+      "prs_closed": 24,
       "prs_merged": 15,
-      "prs_open_eod": 383,
-      "prs_opened": 12,
+      "prs_open_eod": 382,
+      "prs_opened": 10,
       "stars_total": 11932
     },
     {
@@ -9399,7 +9399,7 @@
       "pr_net": -6,
       "prs_closed": 20,
       "prs_merged": 14,
-      "prs_open_eod": 377,
+      "prs_open_eod": 376,
       "prs_opened": 14,
       "stars_total": 11941
     },
@@ -9411,7 +9411,7 @@
       "pr_net": 7,
       "prs_closed": 5,
       "prs_merged": 2,
-      "prs_open_eod": 384,
+      "prs_open_eod": 383,
       "prs_opened": 12,
       "stars_total": 11945
     },
@@ -9423,7 +9423,7 @@
       "pr_net": 3,
       "prs_closed": 6,
       "prs_merged": 2,
-      "prs_open_eod": 387,
+      "prs_open_eod": 386,
       "prs_opened": 9,
       "stars_total": 11949
     },
@@ -9435,7 +9435,7 @@
       "pr_net": 3,
       "prs_closed": 4,
       "prs_merged": 2,
-      "prs_open_eod": 390,
+      "prs_open_eod": 389,
       "prs_opened": 7,
       "stars_total": 11946
     },
@@ -9447,7 +9447,7 @@
       "pr_net": 1,
       "prs_closed": 2,
       "prs_merged": 1,
-      "prs_open_eod": 391,
+      "prs_open_eod": 390,
       "prs_opened": 3,
       "stars_total": 11951
     },
@@ -9459,7 +9459,7 @@
       "pr_net": 6,
       "prs_closed": 7,
       "prs_merged": 3,
-      "prs_open_eod": 397,
+      "prs_open_eod": 396,
       "prs_opened": 13,
       "stars_total": 11958
     },
@@ -9471,7 +9471,7 @@
       "pr_net": 0,
       "prs_closed": 9,
       "prs_merged": 4,
-      "prs_open_eod": 397,
+      "prs_open_eod": 396,
       "prs_opened": 9,
       "stars_total": 11960
     },
@@ -9483,7 +9483,7 @@
       "pr_net": -4,
       "prs_closed": 8,
       "prs_merged": 3,
-      "prs_open_eod": 393,
+      "prs_open_eod": 392,
       "prs_opened": 4,
       "stars_total": 11962
     },
@@ -9495,7 +9495,7 @@
       "pr_net": 9,
       "prs_closed": 13,
       "prs_merged": 10,
-      "prs_open_eod": 402,
+      "prs_open_eod": 401,
       "prs_opened": 22,
       "stars_total": 11972
     },
@@ -9507,7 +9507,7 @@
       "pr_net": 0,
       "prs_closed": 18,
       "prs_merged": 11,
-      "prs_open_eod": 402,
+      "prs_open_eod": 401,
       "prs_opened": 18,
       "stars_total": 11981
     },
@@ -9519,7 +9519,7 @@
       "pr_net": 18,
       "prs_closed": 13,
       "prs_merged": 10,
-      "prs_open_eod": 420,
+      "prs_open_eod": 419,
       "prs_opened": 31,
       "stars_total": 11983
     },
@@ -9531,7 +9531,7 @@
       "pr_net": 16,
       "prs_closed": 7,
       "prs_merged": 6,
-      "prs_open_eod": 436,
+      "prs_open_eod": 435,
       "prs_opened": 23,
       "stars_total": 11996
     },
@@ -9543,7 +9543,7 @@
       "pr_net": -5,
       "prs_closed": 12,
       "prs_merged": 6,
-      "prs_open_eod": 431,
+      "prs_open_eod": 430,
       "prs_opened": 7,
       "stars_total": 12001
     },
@@ -9555,7 +9555,7 @@
       "pr_net": 5,
       "prs_closed": 14,
       "prs_merged": 9,
-      "prs_open_eod": 436,
+      "prs_open_eod": 435,
       "prs_opened": 19,
       "stars_total": 12007
     },
@@ -9567,7 +9567,7 @@
       "pr_net": 0,
       "prs_closed": 28,
       "prs_merged": 18,
-      "prs_open_eod": 436,
+      "prs_open_eod": 435,
       "prs_opened": 28,
       "stars_total": 12037
     },
@@ -9579,7 +9579,7 @@
       "pr_net": 6,
       "prs_closed": 21,
       "prs_merged": 20,
-      "prs_open_eod": 442,
+      "prs_open_eod": 441,
       "prs_opened": 27,
       "stars_total": 12068
     },
@@ -9591,7 +9591,7 @@
       "pr_net": 15,
       "prs_closed": 8,
       "prs_merged": 6,
-      "prs_open_eod": 457,
+      "prs_open_eod": 456,
       "prs_opened": 23,
       "stars_total": 12088
     },
@@ -9603,7 +9603,7 @@
       "pr_net": 2,
       "prs_closed": 11,
       "prs_merged": 8,
-      "prs_open_eod": 459,
+      "prs_open_eod": 458,
       "prs_opened": 13,
       "stars_total": 12100
     },
@@ -9615,7 +9615,7 @@
       "pr_net": 0,
       "prs_closed": 8,
       "prs_merged": 7,
-      "prs_open_eod": 459,
+      "prs_open_eod": 458,
       "prs_opened": 8,
       "stars_total": 12105
     },
@@ -9627,7 +9627,7 @@
       "pr_net": 3,
       "prs_closed": 13,
       "prs_merged": 9,
-      "prs_open_eod": 462,
+      "prs_open_eod": 461,
       "prs_opened": 16,
       "stars_total": 12108
     },
@@ -9636,11 +9636,11 @@
       "date": "2026-10-20",
       "forks_total": 2158,
       "github_contributors_total": 406,
-      "pr_net": 8,
+      "pr_net": 7,
       "prs_closed": 20,
       "prs_merged": 14,
-      "prs_open_eod": 470,
-      "prs_opened": 28,
+      "prs_open_eod": 468,
+      "prs_opened": 27,
       "stars_total": 12120
     },
     {
@@ -9651,7 +9651,7 @@
       "pr_net": 0,
       "prs_closed": 28,
       "prs_merged": 20,
-      "prs_open_eod": 470,
+      "prs_open_eod": 468,
       "prs_opened": 28,
       "stars_total": 12130
     },
@@ -9663,7 +9663,7 @@
       "pr_net": -24,
       "prs_closed": 40,
       "prs_merged": 32,
-      "prs_open_eod": 446,
+      "prs_open_eod": 444,
       "prs_opened": 16,
       "stars_total": 12143
     },
@@ -9675,7 +9675,7 @@
       "pr_net": 9,
       "prs_closed": 13,
       "prs_merged": 7,
-      "prs_open_eod": 455,
+      "prs_open_eod": 453,
       "prs_opened": 22,
       "stars_total": 12152
     },
@@ -9687,7 +9687,7 @@
       "pr_net": 6,
       "prs_closed": 12,
       "prs_merged": 8,
-      "prs_open_eod": 461,
+      "prs_open_eod": 459,
       "prs_opened": 18,
       "stars_total": 12156
     },
@@ -9699,7 +9699,7 @@
       "pr_net": -1,
       "prs_closed": 8,
       "prs_merged": 7,
-      "prs_open_eod": 460,
+      "prs_open_eod": 458,
       "prs_opened": 7,
       "stars_total": 12159
     },
@@ -9711,7 +9711,7 @@
       "pr_net": 9,
       "prs_closed": 11,
       "prs_merged": 6,
-      "prs_open_eod": 469,
+      "prs_open_eod": 467,
       "prs_opened": 20,
       "stars_total": 12164
     },
@@ -9723,7 +9723,7 @@
       "pr_net": 6,
       "prs_closed": 19,
       "prs_merged": 14,
-      "prs_open_eod": 475,
+      "prs_open_eod": 473,
       "prs_opened": 25,
       "stars_total": 12180
     },
@@ -9735,7 +9735,7 @@
       "pr_net": 4,
       "prs_closed": 21,
       "prs_merged": 18,
-      "prs_open_eod": 479,
+      "prs_open_eod": 477,
       "prs_opened": 25,
       "stars_total": 12185
     },
@@ -9747,7 +9747,7 @@
       "pr_net": -14,
       "prs_closed": 31,
       "prs_merged": 19,
-      "prs_open_eod": 465,
+      "prs_open_eod": 463,
       "prs_opened": 17,
       "stars_total": 12209
     },
@@ -9759,7 +9759,7 @@
       "pr_net": 8,
       "prs_closed": 11,
       "prs_merged": 11,
-      "prs_open_eod": 473,
+      "prs_open_eod": 471,
       "prs_opened": 19,
       "stars_total": 12229
     },
@@ -9771,7 +9771,7 @@
       "pr_net": -5,
       "prs_closed": 15,
       "prs_merged": 10,
-      "prs_open_eod": 468,
+      "prs_open_eod": 466,
       "prs_opened": 10,
       "stars_total": 12242
     },
@@ -9783,7 +9783,7 @@
       "pr_net": -1,
       "prs_closed": 6,
       "prs_merged": 3,
-      "prs_open_eod": 467,
+      "prs_open_eod": 465,
       "prs_opened": 5,
       "stars_total": 12251
     },
@@ -9795,7 +9795,7 @@
       "pr_net": -3,
       "prs_closed": 14,
       "prs_merged": 10,
-      "prs_open_eod": 464,
+      "prs_open_eod": 462,
       "prs_opened": 11,
       "stars_total": 12256
     },
@@ -9807,7 +9807,7 @@
       "pr_net": 1,
       "prs_closed": 10,
       "prs_merged": 8,
-      "prs_open_eod": 465,
+      "prs_open_eod": 463,
       "prs_opened": 11,
       "stars_total": 12262
     },
@@ -9819,7 +9819,7 @@
       "pr_net": -4,
       "prs_closed": 25,
       "prs_merged": 20,
-      "prs_open_eod": 461,
+      "prs_open_eod": 459,
       "prs_opened": 21,
       "stars_total": 12271
     },
@@ -9831,7 +9831,7 @@
       "pr_net": 0,
       "prs_closed": 28,
       "prs_merged": 20,
-      "prs_open_eod": 461,
+      "prs_open_eod": 459,
       "prs_opened": 28,
       "stars_total": 12278
     },
@@ -9843,7 +9843,7 @@
       "pr_net": 9,
       "prs_closed": 17,
       "prs_merged": 13,
-      "prs_open_eod": 470,
+      "prs_open_eod": 468,
       "prs_opened": 26,
       "stars_total": 12289
     },
@@ -9855,7 +9855,7 @@
       "pr_net": 11,
       "prs_closed": 11,
       "prs_merged": 6,
-      "prs_open_eod": 481,
+      "prs_open_eod": 479,
       "prs_opened": 22,
       "stars_total": 12301
     },
@@ -9867,7 +9867,7 @@
       "pr_net": 5,
       "prs_closed": 9,
       "prs_merged": 8,
-      "prs_open_eod": 486,
+      "prs_open_eod": 484,
       "prs_opened": 14,
       "stars_total": 12307
     },
@@ -9879,7 +9879,7 @@
       "pr_net": 2,
       "prs_closed": 12,
       "prs_merged": 6,
-      "prs_open_eod": 488,
+      "prs_open_eod": 486,
       "prs_opened": 14,
       "stars_total": 12310
     },
@@ -9891,7 +9891,7 @@
       "pr_net": 2,
       "prs_closed": 22,
       "prs_merged": 19,
-      "prs_open_eod": 490,
+      "prs_open_eod": 488,
       "prs_opened": 24,
       "stars_total": 12320
     },
@@ -9903,7 +9903,7 @@
       "pr_net": 3,
       "prs_closed": 30,
       "prs_merged": 26,
-      "prs_open_eod": 493,
+      "prs_open_eod": 491,
       "prs_opened": 33,
       "stars_total": 12332
     },
@@ -9915,7 +9915,7 @@
       "pr_net": -24,
       "prs_closed": 42,
       "prs_merged": 18,
-      "prs_open_eod": 469,
+      "prs_open_eod": 467,
       "prs_opened": 18,
       "stars_total": 12344
     },
@@ -9927,7 +9927,7 @@
       "pr_net": -3,
       "prs_closed": 19,
       "prs_merged": 14,
-      "prs_open_eod": 466,
+      "prs_open_eod": 464,
       "prs_opened": 16,
       "stars_total": 12350
     },
@@ -9939,7 +9939,7 @@
       "pr_net": 3,
       "prs_closed": 10,
       "prs_merged": 7,
-      "prs_open_eod": 469,
+      "prs_open_eod": 467,
       "prs_opened": 13,
       "stars_total": 12359
     },
@@ -9951,7 +9951,7 @@
       "pr_net": 7,
       "prs_closed": 2,
       "prs_merged": 0,
-      "prs_open_eod": 476,
+      "prs_open_eod": 474,
       "prs_opened": 9,
       "stars_total": 12363
     },
@@ -9963,7 +9963,7 @@
       "pr_net": 10,
       "prs_closed": 10,
       "prs_merged": 6,
-      "prs_open_eod": 486,
+      "prs_open_eod": 484,
       "prs_opened": 20,
       "stars_total": 12368
     },
@@ -9975,7 +9975,7 @@
       "pr_net": 7,
       "prs_closed": 10,
       "prs_merged": 8,
-      "prs_open_eod": 493,
+      "prs_open_eod": 491,
       "prs_opened": 17,
       "stars_total": 12376
     },
@@ -9987,7 +9987,7 @@
       "pr_net": 10,
       "prs_closed": 15,
       "prs_merged": 14,
-      "prs_open_eod": 503,
+      "prs_open_eod": 501,
       "prs_opened": 25,
       "stars_total": 12380
     },
@@ -9999,7 +9999,7 @@
       "pr_net": 3,
       "prs_closed": 27,
       "prs_merged": 18,
-      "prs_open_eod": 506,
+      "prs_open_eod": 504,
       "prs_opened": 30,
       "stars_total": 12390
     },
@@ -10011,7 +10011,7 @@
       "pr_net": 8,
       "prs_closed": 6,
       "prs_merged": 5,
-      "prs_open_eod": 514,
+      "prs_open_eod": 512,
       "prs_opened": 14,
       "stars_total": 12395
     },
@@ -10023,7 +10023,7 @@
       "pr_net": 7,
       "prs_closed": 8,
       "prs_merged": 7,
-      "prs_open_eod": 521,
+      "prs_open_eod": 519,
       "prs_opened": 15,
       "stars_total": 12401
     },
@@ -10035,7 +10035,7 @@
       "pr_net": 8,
       "prs_closed": 3,
       "prs_merged": 3,
-      "prs_open_eod": 529,
+      "prs_open_eod": 527,
       "prs_opened": 11,
       "stars_total": 12407
     },
@@ -10047,7 +10047,7 @@
       "pr_net": 3,
       "prs_closed": 17,
       "prs_merged": 11,
-      "prs_open_eod": 532,
+      "prs_open_eod": 530,
       "prs_opened": 20,
       "stars_total": 12433
     },
@@ -10059,7 +10059,7 @@
       "pr_net": 2,
       "prs_closed": 17,
       "prs_merged": 17,
-      "prs_open_eod": 534,
+      "prs_open_eod": 532,
       "prs_opened": 19,
       "stars_total": 12455
     },
@@ -10071,7 +10071,7 @@
       "pr_net": -3,
       "prs_closed": 28,
       "prs_merged": 25,
-      "prs_open_eod": 531,
+      "prs_open_eod": 529,
       "prs_opened": 25,
       "stars_total": 12465
     },
@@ -10083,7 +10083,7 @@
       "pr_net": 1,
       "prs_closed": 25,
       "prs_merged": 20,
-      "prs_open_eod": 532,
+      "prs_open_eod": 530,
       "prs_opened": 26,
       "stars_total": 12480
     },
@@ -10095,7 +10095,7 @@
       "pr_net": -20,
       "prs_closed": 29,
       "prs_merged": 20,
-      "prs_open_eod": 512,
+      "prs_open_eod": 510,
       "prs_opened": 9,
       "stars_total": 12485
     },
@@ -10107,7 +10107,7 @@
       "pr_net": 5,
       "prs_closed": 8,
       "prs_merged": 4,
-      "prs_open_eod": 517,
+      "prs_open_eod": 515,
       "prs_opened": 13,
       "stars_total": 12497
     },
@@ -10119,7 +10119,7 @@
       "pr_net": -3,
       "prs_closed": 7,
       "prs_merged": 4,
-      "prs_open_eod": 514,
+      "prs_open_eod": 512,
       "prs_opened": 4,
       "stars_total": 12506
     },
@@ -10131,7 +10131,7 @@
       "pr_net": -7,
       "prs_closed": 21,
       "prs_merged": 16,
-      "prs_open_eod": 507,
+      "prs_open_eod": 505,
       "prs_opened": 14,
       "stars_total": 12520
     },
@@ -10143,7 +10143,7 @@
       "pr_net": 0,
       "prs_closed": 19,
       "prs_merged": 13,
-      "prs_open_eod": 507,
+      "prs_open_eod": 505,
       "prs_opened": 19,
       "stars_total": 12537
     },
@@ -10155,7 +10155,7 @@
       "pr_net": -3,
       "prs_closed": 18,
       "prs_merged": 9,
-      "prs_open_eod": 504,
+      "prs_open_eod": 502,
       "prs_opened": 15,
       "stars_total": 12555
     },
@@ -10167,7 +10167,7 @@
       "pr_net": -4,
       "prs_closed": 16,
       "prs_merged": 9,
-      "prs_open_eod": 500,
+      "prs_open_eod": 498,
       "prs_opened": 12,
       "stars_total": 12561
     },
@@ -10179,7 +10179,7 @@
       "pr_net": -1,
       "prs_closed": 21,
       "prs_merged": 15,
-      "prs_open_eod": 499,
+      "prs_open_eod": 497,
       "prs_opened": 20,
       "stars_total": 12568
     },
@@ -10191,7 +10191,7 @@
       "pr_net": 0,
       "prs_closed": 14,
       "prs_merged": 11,
-      "prs_open_eod": 499,
+      "prs_open_eod": 497,
       "prs_opened": 14,
       "stars_total": 12573
     },
@@ -10203,7 +10203,7 @@
       "pr_net": 2,
       "prs_closed": 6,
       "prs_merged": 2,
-      "prs_open_eod": 501,
+      "prs_open_eod": 499,
       "prs_opened": 8,
       "stars_total": 12578
     },
@@ -10215,7 +10215,7 @@
       "pr_net": 3,
       "prs_closed": 26,
       "prs_merged": 21,
-      "prs_open_eod": 504,
+      "prs_open_eod": 502,
       "prs_opened": 29,
       "stars_total": 12583
     },
@@ -10227,7 +10227,7 @@
       "pr_net": -9,
       "prs_closed": 32,
       "prs_merged": 25,
-      "prs_open_eod": 495,
+      "prs_open_eod": 493,
       "prs_opened": 23,
       "stars_total": 12590
     },
@@ -10239,7 +10239,7 @@
       "pr_net": 1,
       "prs_closed": 21,
       "prs_merged": 10,
-      "prs_open_eod": 496,
+      "prs_open_eod": 494,
       "prs_opened": 22,
       "stars_total": 12603
     },
@@ -10251,7 +10251,7 @@
       "pr_net": 11,
       "prs_closed": 16,
       "prs_merged": 12,
-      "prs_open_eod": 507,
+      "prs_open_eod": 505,
       "prs_opened": 27,
       "stars_total": 12607
     },
@@ -10263,7 +10263,7 @@
       "pr_net": 0,
       "prs_closed": 15,
       "prs_merged": 9,
-      "prs_open_eod": 507,
+      "prs_open_eod": 505,
       "prs_opened": 15,
       "stars_total": 12622
     },
@@ -10275,7 +10275,7 @@
       "pr_net": 8,
       "prs_closed": 13,
       "prs_merged": 7,
-      "prs_open_eod": 515,
+      "prs_open_eod": 513,
       "prs_opened": 21,
       "stars_total": 12626
     },
@@ -10287,7 +10287,7 @@
       "pr_net": 2,
       "prs_closed": 7,
       "prs_merged": 5,
-      "prs_open_eod": 517,
+      "prs_open_eod": 515,
       "prs_opened": 9,
       "stars_total": 12624
     },
@@ -10299,7 +10299,7 @@
       "pr_net": 14,
       "prs_closed": 7,
       "prs_merged": 3,
-      "prs_open_eod": 531,
+      "prs_open_eod": 529,
       "prs_opened": 21,
       "stars_total": 12635
     },
@@ -10311,7 +10311,7 @@
       "pr_net": -13,
       "prs_closed": 23,
       "prs_merged": 19,
-      "prs_open_eod": 518,
+      "prs_open_eod": 516,
       "prs_opened": 10,
       "stars_total": 12642
     },
@@ -10323,7 +10323,7 @@
       "pr_net": 12,
       "prs_closed": 9,
       "prs_merged": 6,
-      "prs_open_eod": 530,
+      "prs_open_eod": 528,
       "prs_opened": 21,
       "stars_total": 12643
     },
@@ -10332,11 +10332,11 @@
       "date": "2026-12-17",
       "forks_total": 2305,
       "github_contributors_total": 492,
-      "pr_net": 1,
+      "pr_net": 2,
       "prs_closed": 27,
       "prs_merged": 21,
-      "prs_open_eod": 531,
-      "prs_opened": 28,
+      "prs_open_eod": 530,
+      "prs_opened": 29,
       "stars_total": 12649
     },
     {
@@ -10344,11 +10344,11 @@
       "date": "2026-12-18",
       "forks_total": 2312,
       "github_contributors_total": 492,
-      "pr_net": 15,
+      "pr_net": 16,
       "prs_closed": 20,
       "prs_merged": 17,
       "prs_open_eod": 546,
-      "prs_opened": 35,
+      "prs_opened": 36,
       "stars_total": 12658
     },
     {
@@ -10440,11 +10440,11 @@
       "date": "2026-12-26",
       "forks_total": 2358,
       "github_contributors_total": 492,
-      "pr_net": -14,
+      "pr_net": -15,
       "prs_closed": 21,
       "prs_merged": 0,
-      "prs_open_eod": 584,
-      "prs_opened": 7,
+      "prs_open_eod": 583,
+      "prs_opened": 6,
       "stars_total": 12701
     },
     {
@@ -10455,7 +10455,7 @@
       "pr_net": 8,
       "prs_closed": 0,
       "prs_merged": 0,
-      "prs_open_eod": 592,
+      "prs_open_eod": 591,
       "prs_opened": 8,
       "stars_total": 12706
     },
@@ -10467,7 +10467,7 @@
       "pr_net": 7,
       "prs_closed": 6,
       "prs_merged": 5,
-      "prs_open_eod": 599,
+      "prs_open_eod": 598,
       "prs_opened": 13,
       "stars_total": 12709
     },
@@ -10476,12 +10476,24 @@
       "date": "2026-12-29",
       "forks_total": 2372,
       "github_contributors_total": 495,
-      "pr_net": 3,
-      "prs_closed": 7,
-      "prs_merged": 3,
-      "prs_open_eod": 602,
-      "prs_opened": 10,
+      "pr_net": 8,
+      "prs_closed": 8,
+      "prs_merged": 4,
+      "prs_open_eod": 606,
+      "prs_opened": 16,
       "stars_total": 12710
+    },
+    {
+      "contributors_total": 464,
+      "date": "2026-12-30",
+      "forks_total": 2378,
+      "github_contributors_total": 495,
+      "pr_net": 0,
+      "prs_closed": 0,
+      "prs_merged": 0,
+      "prs_open_eod": 606,
+      "prs_opened": 0,
+      "stars_total": 12715
     }
   ],
   "events": {
@@ -28587,16 +28599,6 @@
         "merged_at": null
       },
       {
-        "closed_at": null,
-        "created_at": "2026-09-28T19:02:17Z",
-        "merged_at": null
-      },
-      {
-        "closed_at": "2026-09-29T02:38:22Z",
-        "created_at": "2026-09-28T19:02:21Z",
-        "merged_at": null
-      },
-      {
         "closed_at": "2026-09-29T00:07:27Z",
         "created_at": "2026-09-28T21:49:35Z",
         "merged_at": null
@@ -30250,11 +30252,6 @@
         "closed_at": "2026-12-03T04:11:14Z",
         "created_at": "2026-10-20T03:15:59Z",
         "merged_at": "2026-12-03T04:11:13Z"
-      },
-      {
-        "closed_at": null,
-        "created_at": "2026-10-20T06:04:08Z",
-        "merged_at": null
       },
       {
         "closed_at": "2026-10-20T06:20:27Z",
@@ -35462,6 +35459,11 @@
         "merged_at": "2026-12-17T05:04:46Z"
       },
       {
+        "closed_at": null,
+        "created_at": "2026-12-17T03:10:15Z",
+        "merged_at": null
+      },
+      {
         "closed_at": "2026-12-17T21:36:25Z",
         "created_at": "2026-12-17T03:17:58Z",
         "merged_at": "2026-12-17T21:36:25Z"
@@ -35549,6 +35551,11 @@
       {
         "closed_at": null,
         "created_at": "2026-12-17T16:07:49Z",
+        "merged_at": null
+      },
+      {
+        "closed_at": null,
+        "created_at": "2026-12-17T16:41:40Z",
         "merged_at": null
       },
       {
@@ -36203,11 +36210,6 @@
       },
       {
         "closed_at": null,
-        "created_at": "2026-12-26T08:23:17Z",
-        "merged_at": null
-      },
-      {
-        "closed_at": null,
         "created_at": "2026-12-26T14:13:42Z",
         "merged_at": null
       },
@@ -36312,9 +36314,9 @@
         "merged_at": "2026-12-28T15:49:07Z"
       },
       {
-        "closed_at": null,
+        "closed_at": "2026-12-29T07:14:15Z",
         "created_at": "2026-12-28T15:12:23Z",
-        "merged_at": null
+        "merged_at": "2026-12-29T07:14:15Z"
       },
       {
         "closed_at": null,
@@ -36370,19 +36372,49 @@
         "closed_at": null,
         "created_at": "2026-12-29T05:33:57Z",
         "merged_at": null
+      },
+      {
+        "closed_at": null,
+        "created_at": "2026-12-29T06:32:49Z",
+        "merged_at": null
+      },
+      {
+        "closed_at": null,
+        "created_at": "2026-12-29T07:06:56Z",
+        "merged_at": null
+      },
+      {
+        "closed_at": null,
+        "created_at": "2026-12-29T07:32:54Z",
+        "merged_at": null
+      },
+      {
+        "closed_at": null,
+        "created_at": "2026-12-29T08:16:15Z",
+        "merged_at": null
+      },
+      {
+        "closed_at": null,
+        "created_at": "2026-12-29T13:52:38Z",
+        "merged_at": null
+      },
+      {
+        "closed_at": null,
+        "created_at": "2026-12-29T15:09:03Z",
+        "merged_at": null
       }
     ]
   },
   "excludes_drafts": true,
-  "generated_at": "2026-12-29T07:02:59.249135Z",
+  "generated_at": "2026-12-29T19:56:43.765322Z",
   "repository": "LMCache/LMCache",
   "summary": {
     "current_contributors": 495,
-    "current_forks": 2372,
-    "current_open_prs": 602,
-    "current_stars": 12710,
+    "current_forks": 2378,
+    "current_open_prs": 606,
+    "current_stars": 12715,
     "estimated_contributors": 464,
-    "untracked_forks": 500,
+    "untracked_forks": 506,
     "visible_forks_tracked": 1872
   },
   "timezone": "Asia/Shanghai"
