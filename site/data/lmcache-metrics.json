@@ -10476,11 +10476,11 @@
       "date": "2026-12-29",
       "forks_total": 2372,
       "github_contributors_total": 495,
-      "pr_net": 8,
+      "pr_net": 11,
       "prs_closed": 8,
       "prs_merged": 4,
-      "prs_open_eod": 606,
-      "prs_opened": 16,
+      "prs_open_eod": 609,
+      "prs_opened": 19,
       "stars_total": 12710
     },
     {
@@ -10488,12 +10488,12 @@
       "date": "2026-12-30",
       "forks_total": 2378,
       "github_contributors_total": 495,
-      "pr_net": 0,
-      "prs_closed": 0,
-      "prs_merged": 0,
-      "prs_open_eod": 606,
-      "prs_opened": 0,
-      "stars_total": 12715
+      "pr_net": 4,
+      "prs_closed": 1,
+      "prs_merged": 1,
+      "prs_open_eod": 613,
+      "prs_opened": 5,
+      "stars_total": 12718
     }
   ],
   "events": {
@@ -36339,9 +36339,9 @@
         "merged_at": null
       },
       {
-        "closed_at": null,
+        "closed_at": "2026-12-30T05:55:41Z",
         "created_at": "2026-12-29T00:49:51Z",
-        "merged_at": null
+        "merged_at": "2026-12-30T05:55:41Z"
       },
       {
         "closed_at": null,
@@ -36361,6 +36361,11 @@
       {
         "closed_at": null,
         "created_at": "2026-12-29T03:44:15Z",
+        "merged_at": null
+      },
+      {
+        "closed_at": null,
+        "created_at": "2026-12-29T03:52:06Z",
         "merged_at": null
       },
       {
@@ -36390,7 +36395,17 @@
       },
       {
         "closed_at": null,
+        "created_at": "2026-12-29T08:15:31Z",
+        "merged_at": null
+      },
+      {
+        "closed_at": null,
         "created_at": "2026-12-29T08:16:15Z",
+        "merged_at": null
+      },
+      {
+        "closed_at": null,
+        "created_at": "2026-12-29T11:06:38Z",
         "merged_at": null
       },
       {
@@ -36402,17 +36417,42 @@
         "closed_at": null,
         "created_at": "2026-12-29T15:09:03Z",
         "merged_at": null
+      },
+      {
+        "closed_at": null,
+        "created_at": "2026-12-29T19:47:40Z",
+        "merged_at": null
+      },
+      {
+        "closed_at": null,
+        "created_at": "2026-12-30T00:17:54Z",
+        "merged_at": null
+      },
+      {
+        "closed_at": null,
+        "created_at": "2026-12-30T00:32:22Z",
+        "merged_at": null
+      },
+      {
+        "closed_at": null,
+        "created_at": "2026-12-30T00:36:20Z",
+        "merged_at": null
+      },
+      {
+        "closed_at": null,
+        "created_at": "2026-12-30T05:41:45Z",
+        "merged_at": null
       }
     ]
   },
   "excludes_drafts": true,
-  "generated_at": "2026-12-29T19:56:43.765322Z",
+  "generated_at": "2026-12-30T06:20:11.202449Z",
   "repository": "LMCache/LMCache",
   "summary": {
     "current_contributors": 495,
     "current_forks": 2378,
-    "current_open_prs": 606,
-    "current_stars": 12715,
+    "current_open_prs": 613,
+    "current_stars": 12718,
     "estimated_contributors": 464,
     "untracked_forks": 506,
     "visible_forks_tracked": 1872
